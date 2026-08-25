@@ -1,0 +1,65 @@
+.main {
+  border-bottom: 1px solid #e7e9fc;
+  /* padding: 24px 0; */
+}
+
+.main .container {
+  display: flex;
+}
+
+.logo-head {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: row;
+}
+
+.main-nav {
+  margin-left: 76px;
+  margin-right: auto;
+}
+
+.main-nav-link {
+  display: block;
+  padding: 24px 0;
+}
+
+.main-nav-list {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.main-nav-link:hover,
+.main-nav-link:active,
+.main-nav-link:focus {
+  color: #404bbf;
+}
+
+.address-link:hover,
+.address-link:focus {
+  color: #404bbf;
+}
+
+.address-list {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.address-link {
+  display: block;
+  font-weight: 400;
+  color: #434455;
+  padding: 24px 0;
+}

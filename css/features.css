@@ -1,0 +1,23 @@
+.features-titles {
+  font-size: 20px;
+  line-height: 1.2;
+}
+.features-descriptions {
+  font-weight: 400;
+  color: #434455;
+}
+.features-list {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: row;
+  gap: 24px;
+}
+
+.features-titles {
+  margin-bottom: 8px;
+}
+
+.features-items {
+  width: calc((100% - 72px) / 4);
+}

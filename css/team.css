@@ -1,0 +1,47 @@
+.teammates {
+  background-color: #f4f4fd;
+  display: flex;
+}
+
+.teammates-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.teammates-items {
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
+  border-radius: 0 0 4px 4px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.teammates-names {
+  font-size: 20px;
+  line-height: 1.2;
+  text-align: center;
+  margin-bottom: 8px;
+}
+.teammates-position {
+  font-weight: 400;
+  text-align: center;
+  color: #434455;
+}
+
+.teammates-list {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 24px;
+}
+
+.team-content {
+  padding: 32px 16px;
+}
