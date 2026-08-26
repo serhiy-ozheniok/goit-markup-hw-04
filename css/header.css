@@ -46,7 +46,7 @@
   color: #404bbf;
 }
 
-.main-nav-link:hover::after {
+.main-nav-link.active::after {
   content: '';
   display: inline-block;
   border-radius: 2px;
@@ -76,5 +76,9 @@
 
 .address-link:hover,
 .address-link:focus {
+  color: #404bbf;
+}
+
+.main-nav-link.active {
   color: #404bbf;
 }
